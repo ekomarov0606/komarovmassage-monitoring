@@ -1,165 +1,65 @@
 {
-  "generatedAt": "2026-11-27T14:45:59.917Z",
+  "generatedAt": "2026-11-28T13:56:24.205Z",
   "summary": {
-    "performance": 87,
-    "seo": 100,
-    "accessibility": 97,
-    "bestPractices": 100,
-    "lcp": 1612.2614999999996,
-    "bytes": 478926,
-    "errors": 15,
-    "warnings": 67
+    "performance": 100,
+    "seo": 82,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "lcp": 210.42000000000002,
+    "bytes": 5099,
+    "errors": 27,
+    "warnings": 9
   },
   "pages": [
     {
       "url": "https://komarovmassage.lv/en/",
       "label": "EN — Главная",
-      "performance": 87,
-      "seo": 100,
-      "accessibility": 94,
-      "bestPractices": 100,
-      "lcp": 1612.2614999999996,
-      "cls": 0.005565106738513865,
-      "bytes": 3582484,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 211.0365,
+      "cls": 0,
+      "bytes": 5100,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
           ]
         },
         {
-          "id": "target-size",
-          "title": "Touch targets do not have sufficient size or spacing.",
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
           "description": "",
-          "displayValue": "",
+          "displayValue": "141 errors found",
           "score": 0,
           "categories": [
-            "accessibility"
+            "seo"
           ]
         },
         {
-          "id": "aria-allowed-role",
-          "title": "Uses ARIA roles on incompatible elements",
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "label-content-name-mismatch",
-          "title": "Elements with visible text labels do not have matching accessible names.",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "",
+          "displayValue": "2 failure reasons",
           "score": 0,
-          "categories": [
-            "accessibility"
-          ]
-        },
-        {
-          "id": "total-byte-weight",
-          "title": "Большой общий вес страницы",
-          "description": "",
-          "displayValue": "Total size was 3,499 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
-          "description": "",
-          "displayValue": "12 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "font-display",
-          "title": "Настройте отображение веб-шрифтов",
-          "description": "",
-          "displayValue": "",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unused-css-rules",
-          "title": "Неиспользуемые CSS-стили",
-          "description": "",
-          "displayValue": "Potential savings of 68 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-responsive-images",
-          "title": "Некоторые изображения имеют избыточный размер",
-          "description": "",
-          "displayValue": "Potential savings of 2,551 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "dom-size",
-          "title": "Слишком большой DOM",
-          "description": "",
-          "displayValue": "1,114 elements",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 11 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.7 s",
-          "score": 51,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.8 s",
-          "score": 76,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.7 s",
-          "score": 79,
           "categories": [
             "performance"
           ]
@@ -169,82 +69,52 @@
     {
       "url": "https://komarovmassage.lv/en/certificates",
       "label": "EN — Сертификаты",
-      "performance": 87,
-      "seo": 100,
-      "accessibility": 98,
-      "bestPractices": 100,
-      "lcp": 1702.2235,
-      "cls": 0.0714534213616705,
-      "bytes": 478926,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 209.48000000000002,
+      "cls": 0,
+      "bytes": 5099,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
+          ]
+        },
+        {
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
+          "description": "",
+          "displayValue": "141 errors found",
+          "score": 0,
+          "categories": [
+            "seo"
+          ]
+        },
+        {
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
+          "description": "",
+          "displayValue": "",
+          "score": 0,
+          "categories": [
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "uses-responsive-images",
-          "title": "Некоторые изображения имеют избыточный размер",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "Potential savings of 133 KiB",
+          "displayValue": "2 failure reasons",
           "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
-          "description": "",
-          "displayValue": "8 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 61,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.6 s",
-          "score": 73,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 86,
           "categories": [
             "performance"
           ]
@@ -254,72 +124,52 @@
     {
       "url": "https://komarovmassage.lv/en/vyezd",
       "label": "EN — Выезд на дом",
-      "performance": 91,
-      "seo": 100,
-      "accessibility": 98,
-      "bestPractices": 100,
-      "lcp": 1367.695,
-      "cls": 0.02154149171577006,
-      "bytes": 272946,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 209.42700000000002,
+      "cls": 0,
+      "bytes": 5102,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
+          ]
+        },
+        {
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
+          "description": "",
+          "displayValue": "141 errors found",
+          "score": 0,
+          "categories": [
+            "seo"
+          ]
+        },
+        {
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
+          "description": "",
+          "displayValue": "",
+          "score": 0,
+          "categories": [
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "7 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 64,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 85,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 88,
+          "displayValue": "2 failure reasons",
+          "score": 0,
           "categories": [
             "performance"
           ]
@@ -329,152 +179,52 @@
     {
       "url": "https://komarovmassage.lv/lv/",
       "label": "LV — Главная",
-      "performance": 87,
-      "seo": 100,
-      "accessibility": 94,
-      "bestPractices": 100,
-      "lcp": 1601.2640000000001,
-      "cls": 0.00605884430224531,
-      "bytes": 3657964,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 211.707,
+      "cls": 0,
+      "bytes": 5094,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
           ]
         },
         {
-          "id": "target-size",
-          "title": "Touch targets do not have sufficient size or spacing.",
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
           "description": "",
-          "displayValue": "",
+          "displayValue": "141 errors found",
           "score": 0,
           "categories": [
-            "accessibility"
+            "seo"
           ]
         },
         {
-          "id": "aria-allowed-role",
-          "title": "Uses ARIA roles on incompatible elements",
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "unused-css-rules",
-          "title": "Неиспользуемые CSS-стили",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "Potential savings of 68 KiB",
+          "displayValue": "2 failure reasons",
           "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "label-content-name-mismatch",
-          "title": "Elements with visible text labels do not have matching accessible names.",
-          "description": "",
-          "displayValue": "",
-          "score": 0,
-          "categories": [
-            "accessibility"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.7 s",
-          "score": 49,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "total-byte-weight",
-          "title": "Большой общий вес страницы",
-          "description": "",
-          "displayValue": "Total size was 3,572 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
-          "description": "",
-          "displayValue": "12 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "font-display",
-          "title": "Настройте отображение веб-шрифтов",
-          "description": "",
-          "displayValue": "",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-responsive-images",
-          "title": "Некоторые изображения имеют избыточный размер",
-          "description": "",
-          "displayValue": "Potential savings of 2,551 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "dom-size",
-          "title": "Слишком большой DOM",
-          "description": "",
-          "displayValue": "1,114 elements",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 11 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.9 s",
-          "score": 77,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.7 s",
-          "score": 79,
           "categories": [
             "performance"
           ]
@@ -484,82 +234,52 @@
     {
       "url": "https://komarovmassage.lv/lv/certificates",
       "label": "LV — Сертификаты",
-      "performance": 87,
-      "seo": 100,
-      "accessibility": 98,
-      "bestPractices": 100,
-      "lcp": 1658.3150000000003,
-      "cls": 0.07349510549731196,
-      "bytes": 476417,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 210.3075,
+      "cls": 0,
+      "bytes": 5098,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
+          ]
+        },
+        {
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
+          "description": "",
+          "displayValue": "141 errors found",
+          "score": 0,
+          "categories": [
+            "seo"
+          ]
+        },
+        {
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
+          "description": "",
+          "displayValue": "",
+          "score": 0,
+          "categories": [
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "uses-responsive-images",
-          "title": "Некоторые изображения имеют избыточный размер",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "Potential savings of 133 KiB",
+          "displayValue": "2 failure reasons",
           "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
-          "description": "",
-          "displayValue": "8 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 60,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.7 s",
-          "score": 75,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.5 s",
-          "score": 85,
           "categories": [
             "performance"
           ]
@@ -569,72 +289,52 @@
     {
       "url": "https://komarovmassage.lv/lv/vyezd",
       "label": "LV — Выезд на дом",
-      "performance": 90,
-      "seo": 100,
-      "accessibility": 98,
-      "bestPractices": 100,
-      "lcp": 1410.21,
-      "cls": 0.01030885534509964,
-      "bytes": 324086,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 210.83749999999998,
+      "cls": 0,
+      "bytes": 5097,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
+          ]
+        },
+        {
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
+          "description": "",
+          "displayValue": "141 errors found",
+          "score": 0,
+          "categories": [
+            "seo"
+          ]
+        },
+        {
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
+          "description": "",
+          "displayValue": "",
+          "score": 0,
+          "categories": [
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "7 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 61,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 83,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 86,
+          "displayValue": "2 failure reasons",
+          "score": 0,
           "categories": [
             "performance"
           ]
@@ -644,152 +344,52 @@
     {
       "url": "https://komarovmassage.lv/ru/",
       "label": "RU — Главная",
-      "performance": 86,
-      "seo": 100,
-      "accessibility": 94,
-      "bestPractices": 100,
-      "lcp": 1615.1115,
-      "cls": 0.004286290801854482,
-      "bytes": 3656816,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 213.2185,
+      "cls": 0,
+      "bytes": 5098,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
           ]
         },
         {
-          "id": "target-size",
-          "title": "Touch targets do not have sufficient size or spacing.",
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
           "description": "",
-          "displayValue": "",
+          "displayValue": "141 errors found",
           "score": 0,
           "categories": [
-            "accessibility"
+            "seo"
           ]
         },
         {
-          "id": "aria-allowed-role",
-          "title": "Uses ARIA roles on incompatible elements",
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "label-content-name-mismatch",
-          "title": "Elements with visible text labels do not have matching accessible names.",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "",
+          "displayValue": "2 failure reasons",
           "score": 0,
-          "categories": [
-            "accessibility"
-          ]
-        },
-        {
-          "id": "total-byte-weight",
-          "title": "Большой общий вес страницы",
-          "description": "",
-          "displayValue": "Total size was 3,571 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
-          "description": "",
-          "displayValue": "12 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "font-display",
-          "title": "Настройте отображение веб-шрифтов",
-          "description": "",
-          "displayValue": "",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unused-css-rules",
-          "title": "Неиспользуемые CSS-стили",
-          "description": "",
-          "displayValue": "Potential savings of 68 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-responsive-images",
-          "title": "Некоторые изображения имеют избыточный размер",
-          "description": "",
-          "displayValue": "Potential savings of 2,551 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "dom-size",
-          "title": "Слишком большой DOM",
-          "description": "",
-          "displayValue": "1,114 elements",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 11 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.6 s",
-          "score": 51,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.6 s",
-          "score": 76,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.9 s",
-          "score": 78,
           "categories": [
             "performance"
           ]
@@ -799,92 +399,52 @@
     {
       "url": "https://komarovmassage.lv/ru/certificates",
       "label": "RU — Сертификаты",
-      "performance": 81,
-      "seo": 100,
-      "accessibility": 98,
-      "bestPractices": 100,
-      "lcp": 1810.8529999999998,
-      "cls": 0.1435740464420669,
-      "bytes": 500867,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 210.42000000000002,
+      "cls": 0,
+      "bytes": 5100,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
+          ]
+        },
+        {
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
+          "description": "",
+          "displayValue": "141 errors found",
+          "score": 0,
+          "categories": [
+            "seo"
+          ]
+        },
+        {
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
+          "description": "",
+          "displayValue": "",
+          "score": 0,
+          "categories": [
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "uses-responsive-images",
-          "title": "Некоторые изображения имеют избыточный размер",
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
           "description": "",
-          "displayValue": "Potential savings of 133 KiB",
+          "displayValue": "2 failure reasons",
           "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
-          "description": "",
-          "displayValue": "8 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.5 s",
-          "score": 58,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.8 s",
-          "score": 69,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "cumulative-layout-shift",
-          "title": "Смещение элементов страницы (CLS)",
-          "description": "",
-          "displayValue": "0.144",
-          "score": 78,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.5 s",
-          "score": 84,
           "categories": [
             "performance"
           ]
@@ -894,72 +454,52 @@
     {
       "url": "https://komarovmassage.lv/ru/vyezd",
       "label": "RU — Выезд на дом",
-      "performance": 90,
-      "seo": 100,
-      "accessibility": 98,
-      "bestPractices": 100,
-      "lcp": 1432.7614999999998,
-      "cls": 0.01250485596461869,
-      "bytes": 317499,
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 209.803,
+      "cls": 0,
+      "bytes": 5103,
       "errors": [
         {
-          "id": "heading-order",
-          "title": "Нарушен порядок заголовков",
+          "id": "errors-in-console",
+          "title": "Ошибки в консоли браузера",
           "description": "",
           "displayValue": "",
           "score": 0,
           "categories": [
-            "accessibility"
+            "best-practices"
+          ]
+        },
+        {
+          "id": "robots-txt",
+          "title": "Проблема с robots.txt",
+          "description": "",
+          "displayValue": "141 errors found",
+          "score": 0,
+          "categories": [
+            "seo"
+          ]
+        },
+        {
+          "id": "meta-description",
+          "title": "У страницы отсутствует meta description",
+          "description": "",
+          "displayValue": "",
+          "score": 0,
+          "categories": [
+            "seo"
           ]
         }
       ],
       "warnings": [
         {
-          "id": "uses-long-cache-ttl",
-          "title": "Настройте более длительное кэширование ресурсов",
+          "id": "bf-cache",
+          "title": "Page didn't prevent back/forward cache restoration",
           "description": "",
-          "displayValue": "7 resources found",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 60,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "largest-contentful-paint",
-          "title": "Отображение самого крупного элемента (LCP)",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 82,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.4 s",
-          "score": 85,
+          "displayValue": "",
+          "score": 0,
           "categories": [
             "performance"
           ]
@@ -1663,6 +1203,18 @@
       "bytes": 478926,
       "errors": 15,
       "warnings": 67
+    },
+    {
+      "timestamp": "2026-11-28T13:56:24.199Z",
+      "run": "65",
+      "performance": 100,
+      "seo": 82,
+      "accessibility": 100,
+      "bestPractices": 96,
+      "lcp": 210.42000000000002,
+      "bytes": 5099,
+      "errors": 27,
+      "warnings": 9
     }
   ]
 }

@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-03T04:39:56.600Z",
+  "generatedAt": "2026-12-04T05:48:58.865Z",
   "summary": {
-    "performance": 88,
+    "performance": 87,
     "seo": 100,
     "accessibility": 97,
     "bestPractices": 100,
-    "lcp": 1558.8239999999998,
-    "bytes": 481040,
+    "lcp": 1615.154,
+    "bytes": 480503,
     "errors": 15,
-    "warnings": 65
+    "warnings": 71
   },
   "pages": [
     {
       "url": "https://komarovmassage.lv/en/",
       "label": "EN — Главная",
-      "performance": 86,
+      "performance": 85,
       "seo": 100,
       "accessibility": 94,
       "bestPractices": 100,
-      "lcp": 1759.7894999999996,
+      "lcp": 1738.4585000000002,
       "cls": 0.005525896845787733,
       "bytes": 3583484,
       "errors": [
@@ -55,16 +55,6 @@
       ],
       "warnings": [
         {
-          "id": "unused-css-rules",
-          "title": "Неиспользуемые CSS-стили",
-          "description": "",
-          "displayValue": "Potential savings of 69 KiB",
-          "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
           "id": "label-content-name-mismatch",
           "title": "Elements with visible text labels do not have matching accessible names.",
           "description": "",
@@ -75,11 +65,11 @@
           ]
         },
         {
-          "id": "unminified-css",
-          "title": "Minify CSS",
+          "id": "first-contentful-paint",
+          "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "Potential savings of 11 KiB",
-          "score": 0,
+          "displayValue": "1.7 s",
+          "score": 43,
           "categories": [
             "performance"
           ]
@@ -115,6 +105,16 @@
           ]
         },
         {
+          "id": "unused-css-rules",
+          "title": "Неиспользуемые CSS-стили",
+          "description": "",
+          "displayValue": "Potential savings of 69 KiB",
+          "score": 50,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
           "id": "uses-responsive-images",
           "title": "Некоторые изображения имеют избыточный размер",
           "description": "",
@@ -135,11 +135,11 @@
           ]
         },
         {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
+          "id": "unminified-css",
+          "title": "Minify CSS",
           "description": "",
-          "displayValue": "1.5 s",
-          "score": 52,
+          "displayValue": "Potential savings of 11 KiB",
+          "score": 50,
           "categories": [
             "performance"
           ]
@@ -148,8 +148,8 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.5 s",
-          "score": 71,
+          "displayValue": "1.8 s",
+          "score": 72,
           "categories": [
             "performance"
           ]
@@ -158,8 +158,8 @@
           "id": "speed-index",
           "title": "Индекс скорости загрузки",
           "description": "",
-          "displayValue": "1.5 s",
-          "score": 81,
+          "displayValue": "1.7 s",
+          "score": 74,
           "categories": [
             "performance"
           ]
@@ -169,13 +169,13 @@
     {
       "url": "https://komarovmassage.lv/en/certificates",
       "label": "EN — Сертификаты",
-      "performance": 91,
+      "performance": 87,
       "seo": 100,
       "accessibility": 98,
       "bestPractices": 100,
-      "lcp": 1513.537,
+      "lcp": 1855.359,
       "cls": 0.006894940596905076,
-      "bytes": 481040,
+      "bytes": 480503,
       "errors": [
         {
           "id": "heading-order",
@@ -190,10 +190,30 @@
       ],
       "warnings": [
         {
+          "id": "unused-css-rules",
+          "title": "Неиспользуемые CSS-стили",
+          "description": "",
+          "displayValue": "Potential savings of 10 KiB",
+          "score": 0,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
           "id": "uses-responsive-images",
           "title": "Некоторые изображения имеют избыточный размер",
           "description": "",
           "displayValue": "Potential savings of 133 KiB",
+          "score": 0,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "description": "",
+          "displayValue": "Potential savings of 6 KiB",
           "score": 0,
           "categories": [
             "performance"
@@ -210,21 +230,11 @@
           ]
         },
         {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 69,
+          "displayValue": "1.4 s",
+          "score": 61,
           "categories": [
             "performance"
           ]
@@ -233,8 +243,18 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.5 s",
-          "score": 80,
+          "displayValue": "1.8 s",
+          "score": 68,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
+          "id": "speed-index",
+          "title": "Индекс скорости загрузки",
+          "description": "",
+          "displayValue": "1.4 s",
+          "score": 86,
           "categories": [
             "performance"
           ]
@@ -244,13 +264,13 @@
     {
       "url": "https://komarovmassage.lv/en/vyezd",
       "label": "EN — Выезд на дом",
-      "performance": 93,
+      "performance": 91,
       "seo": 100,
       "accessibility": 98,
       "bestPractices": 100,
-      "lcp": 1240.701,
+      "lcp": 1370.634,
       "cls": 0.02117149580759527,
-      "bytes": 273943,
+      "bytes": 274050,
       "errors": [
         {
           "id": "heading-order",
@@ -288,8 +308,8 @@
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.2 s",
-          "score": 72,
+          "displayValue": "1.4 s",
+          "score": 64,
           "categories": [
             "performance"
           ]
@@ -298,7 +318,17 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.2 s",
+          "displayValue": "1.4 s",
+          "score": 84,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
+          "id": "speed-index",
+          "title": "Индекс скорости загрузки",
+          "description": "",
+          "displayValue": "1.4 s",
           "score": 88,
           "categories": [
             "performance"
@@ -309,13 +339,13 @@
     {
       "url": "https://komarovmassage.lv/lv/",
       "label": "LV — Главная",
-      "performance": 85,
+      "performance": 87,
       "seo": 100,
       "accessibility": 94,
       "bestPractices": 100,
-      "lcp": 1821.6200000000003,
+      "lcp": 1615.154,
       "cls": 0.005971350004611137,
-      "bytes": 3658996,
+      "bytes": 3658923,
       "errors": [
         {
           "id": "heading-order",
@@ -350,16 +380,6 @@
       ],
       "warnings": [
         {
-          "id": "unused-css-rules",
-          "title": "Неиспользуемые CSS-стили",
-          "description": "",
-          "displayValue": "Potential savings of 69 KiB",
-          "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
           "id": "label-content-name-mismatch",
           "title": "Elements with visible text labels do not have matching accessible names.",
           "description": "",
@@ -370,21 +390,11 @@
           ]
         },
         {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 11 KiB",
-          "score": 0,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.7 s",
-          "score": 45,
+          "displayValue": "1.8 s",
+          "score": 49,
           "categories": [
             "performance"
           ]
@@ -420,6 +430,16 @@
           ]
         },
         {
+          "id": "unused-css-rules",
+          "title": "Неиспользуемые CSS-стили",
+          "description": "",
+          "displayValue": "Potential savings of 69 KiB",
+          "score": 50,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
           "id": "uses-responsive-images",
           "title": "Некоторые изображения имеют избыточный размер",
           "description": "",
@@ -440,11 +460,21 @@
           ]
         },
         {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "description": "",
+          "displayValue": "Potential savings of 11 KiB",
+          "score": 50,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.7 s",
-          "score": 69,
+          "displayValue": "1.9 s",
+          "score": 76,
           "categories": [
             "performance"
           ]
@@ -453,8 +483,8 @@
           "id": "speed-index",
           "title": "Индекс скорости загрузки",
           "description": "",
-          "displayValue": "1.7 s",
-          "score": 76,
+          "displayValue": "1.8 s",
+          "score": 78,
           "categories": [
             "performance"
           ]
@@ -464,13 +494,13 @@
     {
       "url": "https://komarovmassage.lv/lv/certificates",
       "label": "LV — Сертификаты",
-      "performance": 87,
+      "performance": 83,
       "seo": 100,
       "accessibility": 98,
       "bestPractices": 100,
-      "lcp": 1558.8239999999998,
+      "lcp": 1888.544,
       "cls": 0.1120559368138321,
-      "bytes": 478603,
+      "bytes": 478070,
       "errors": [
         {
           "id": "heading-order",
@@ -485,10 +515,30 @@
       ],
       "warnings": [
         {
+          "id": "unused-css-rules",
+          "title": "Неиспользуемые CSS-стили",
+          "description": "",
+          "displayValue": "Potential savings of 10 KiB",
+          "score": 0,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
           "id": "uses-responsive-images",
           "title": "Некоторые изображения имеют избыточный размер",
           "description": "",
           "displayValue": "Potential savings of 133 KiB",
+          "score": 0,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "description": "",
+          "displayValue": "Potential savings of 6 KiB",
           "score": 0,
           "categories": [
             "performance"
@@ -505,21 +555,11 @@
           ]
         },
         {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "description": "",
-          "displayValue": "Potential savings of 6 KiB",
-          "score": 50,
-          "categories": [
-            "performance"
-          ]
-        },
-        {
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 68,
+          "displayValue": "1.4 s",
+          "score": 60,
           "categories": [
             "performance"
           ]
@@ -528,8 +568,18 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.6 s",
-          "score": 78,
+          "displayValue": "1.9 s",
+          "score": 67,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
+          "id": "speed-index",
+          "title": "Индекс скорости загрузки",
+          "description": "",
+          "displayValue": "1.5 s",
+          "score": 85,
           "categories": [
             "performance"
           ]
@@ -543,29 +593,19 @@
           "categories": [
             "performance"
           ]
-        },
-        {
-          "id": "speed-index",
-          "title": "Индекс скорости загрузки",
-          "description": "",
-          "displayValue": "1.3 s",
-          "score": 89,
-          "categories": [
-            "performance"
-          ]
         }
       ]
     },
     {
       "url": "https://komarovmassage.lv/lv/vyezd",
       "label": "LV — Выезд на дом",
-      "performance": 92,
+      "performance": 91,
       "seo": 100,
       "accessibility": 98,
       "bestPractices": 100,
-      "lcp": 1320.2885,
-      "cls": 0.010022422170634185,
-      "bytes": 325083,
+      "lcp": 1401.9175,
+      "cls": 0.01030885534509964,
+      "bytes": 325193,
       "errors": [
         {
           "id": "heading-order",
@@ -603,8 +643,8 @@
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 67,
+          "displayValue": "1.4 s",
+          "score": 62,
           "categories": [
             "performance"
           ]
@@ -613,8 +653,8 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 86,
+          "displayValue": "1.4 s",
+          "score": 83,
           "categories": [
             "performance"
           ]
@@ -623,8 +663,8 @@
           "id": "speed-index",
           "title": "Индекс скорости загрузки",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 89,
+          "displayValue": "1.4 s",
+          "score": 87,
           "categories": [
             "performance"
           ]
@@ -634,13 +674,13 @@
     {
       "url": "https://komarovmassage.lv/ru/",
       "label": "RU — Главная",
-      "performance": 85,
+      "performance": 88,
       "seo": 100,
       "accessibility": 94,
       "bestPractices": 100,
-      "lcp": 1654.8180000000002,
+      "lcp": 1567.713,
       "cls": 0.004251446716511723,
-      "bytes": 3657817,
+      "bytes": 3657794,
       "errors": [
         {
           "id": "heading-order",
@@ -682,16 +722,6 @@
           "score": 0,
           "categories": [
             "accessibility"
-          ]
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "Первое отображение содержимого (FCP)",
-          "description": "",
-          "displayValue": "1.6 s",
-          "score": 47,
-          "categories": [
-            "performance"
           ]
         },
         {
@@ -765,11 +795,21 @@
           ]
         },
         {
+          "id": "first-contentful-paint",
+          "title": "Первое отображение содержимого (FCP)",
+          "description": "",
+          "displayValue": "1.7 s",
+          "score": 51,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
           "displayValue": "1.7 s",
-          "score": 75,
+          "score": 78,
           "categories": [
             "performance"
           ]
@@ -778,8 +818,8 @@
           "id": "speed-index",
           "title": "Индекс скорости загрузки",
           "description": "",
-          "displayValue": "1.9 s",
-          "score": 77,
+          "displayValue": "2.1 s",
+          "score": 80,
           "categories": [
             "performance"
           ]
@@ -789,13 +829,13 @@
     {
       "url": "https://komarovmassage.lv/ru/certificates",
       "label": "RU — Сертификаты",
-      "performance": 84,
+      "performance": 81,
       "seo": 100,
       "accessibility": 98,
       "bestPractices": 100,
-      "lcp": 1676.3339999999998,
+      "lcp": 1883.6509999999998,
       "cls": 0.1352526429542262,
-      "bytes": 503376,
+      "bytes": 502606,
       "errors": [
         {
           "id": "heading-order",
@@ -809,6 +849,16 @@
         }
       ],
       "warnings": [
+        {
+          "id": "unused-css-rules",
+          "title": "Неиспользуемые CSS-стили",
+          "description": "",
+          "displayValue": "Potential savings of 10 KiB",
+          "score": 0,
+          "categories": [
+            "performance"
+          ]
+        },
         {
           "id": "uses-responsive-images",
           "title": "Некоторые изображения имеют избыточный размер",
@@ -843,8 +893,8 @@
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 66,
+          "displayValue": "1.5 s",
+          "score": 58,
           "categories": [
             "performance"
           ]
@@ -853,8 +903,8 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.7 s",
-          "score": 74,
+          "displayValue": "1.9 s",
+          "score": 67,
           "categories": [
             "performance"
           ]
@@ -873,8 +923,8 @@
           "id": "speed-index",
           "title": "Индекс скорости загрузки",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 89,
+          "displayValue": "1.5 s",
+          "score": 84,
           "categories": [
             "performance"
           ]
@@ -884,13 +934,13 @@
     {
       "url": "https://komarovmassage.lv/ru/vyezd",
       "label": "RU — Выезд на дом",
-      "performance": 92,
+      "performance": 90,
       "seo": 100,
       "accessibility": 98,
       "bestPractices": 100,
-      "lcp": 1308.9515,
+      "lcp": 1422.1205,
       "cls": 0.01227546766674635,
-      "bytes": 318506,
+      "bytes": 318609,
       "errors": [
         {
           "id": "heading-order",
@@ -928,8 +978,8 @@
           "id": "first-contentful-paint",
           "title": "Первое отображение содержимого (FCP)",
           "description": "",
-          "displayValue": "1.3 s",
-          "score": 68,
+          "displayValue": "1.4 s",
+          "score": 61,
           "categories": [
             "performance"
           ]
@@ -938,7 +988,17 @@
           "id": "largest-contentful-paint",
           "title": "Отображение самого крупного элемента (LCP)",
           "description": "",
-          "displayValue": "1.3 s",
+          "displayValue": "1.4 s",
+          "score": 83,
+          "categories": [
+            "performance"
+          ]
+        },
+        {
+          "id": "speed-index",
+          "title": "Индекс скорости загрузки",
+          "description": "",
+          "displayValue": "1.4 s",
           "score": 86,
           "categories": [
             "performance"
@@ -1703,6 +1763,18 @@
       "bytes": 481040,
       "errors": 15,
       "warnings": 65
+    },
+    {
+      "timestamp": "2026-12-04T05:48:58.857Z",
+      "run": "70",
+      "performance": 87,
+      "seo": 100,
+      "accessibility": 97,
+      "bestPractices": 100,
+      "lcp": 1615.154,
+      "bytes": 480503,
+      "errors": 15,
+      "warnings": 71
     }
   ]
 }

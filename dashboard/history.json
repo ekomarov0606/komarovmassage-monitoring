@@ -886,5 +886,17 @@
     "bytes": 479872,
     "errors": 15,
     "warnings": 71
+  },
+  {
+    "timestamp": "2026-12-16T15:53:17.333Z",
+    "run": "82",
+    "performance": 86,
+    "seo": 100,
+    "accessibility": 97,
+    "bestPractices": 100,
+    "lcp": 1783.0209999999997,
+    "bytes": 479872,
+    "errors": 15,
+    "warnings": 71
   }
 ]

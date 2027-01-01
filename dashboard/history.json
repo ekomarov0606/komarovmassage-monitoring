@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-10-02T10:06:55.791Z",
-    "run": "7",
-    "performance": 82,
-    "seo": 100,
-    "accessibility": 96,
-    "bestPractices": 100,
-    "lcp": 1782.6129999999998,
-    "bytes": 527911,
-    "errors": 18,
-    "warnings": 102
-  },
-  {
     "timestamp": "2026-10-02T13:59:56.751Z",
     "run": "8",
     "performance": 83,
@@ -1075,6 +1063,18 @@
     "accessibility": 97,
     "bestPractices": 100,
     "lcp": 1367.3929999999998,
+    "bytes": 479872,
+    "errors": 15,
+    "warnings": 62
+  },
+  {
+    "timestamp": "2027-01-01T13:29:21.815Z",
+    "run": "98",
+    "performance": 91,
+    "seo": 100,
+    "accessibility": 97,
+    "bestPractices": 100,
+    "lcp": 1348.684,
     "bytes": 479872,
     "errors": 15,
     "warnings": 62
